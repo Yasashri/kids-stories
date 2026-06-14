@@ -1,0 +1,622 @@
+[
+  {
+    "id": "lila-kindness",
+    "title": "Princess Lila and the Power of Kindness",
+    "description": "Princess Lila lives in a shiny pink castle and loves helping her kingdom's animals.",
+    "category": "Magic & Fantasy",
+    "ageRange": "4-6",
+    "theme": "magic",
+    "color": "#FDEDEC",
+    "slides": [
+      {
+        "text": "Once upon a time, there was a kind princess named Lila who lived in Castle Solara.",
+        "image": "magic_1"
+      },
+      {
+        "text": "One sunny morning, Lila found a little baby bird with a hurt wing near the forest.",
+        "image": "magic_2"
+      },
+      {
+        "text": "She gently wrapped the wing with a soft pink ribbon and gave the bird fresh water.",
+        "image": "magic_3"
+      },
+      {
+        "text": "With Lila's care, the bird healed and sang a magical song that made the flowers bloom!",
+        "image": "magic_4"
+      },
+      {
+        "text": "Princess Lila learned that kindness is the most powerful magic in the whole wide world.",
+        "image": "magic_5"
+      }
+    ]
+  },
+  {
+    "id": "leo-roar",
+    "title": "Leo the Lion Who Lost His Roar",
+    "description": "A little lion cub named Leo tries to find his roar with the help of his safari friends.",
+    "category": "Animal Friends",
+    "ageRange": "2-4",
+    "theme": "animal",
+    "color": "#FEF9E7",
+    "slides": [
+      {
+        "text": "Leo was a tiny lion cub who loved to play in the tall golden grass.",
+        "image": "animal_1"
+      },
+      {
+        "text": "One morning, Leo tried to say hello to a butterfly, but only a tiny squeak came out!",
+        "image": "animal_2"
+      },
+      {
+        "text": "His friend Pippa the Monkey tried to help. 'Eat this sweet banana, it will help your throat!'",
+        "image": "animal_3"
+      },
+      {
+        "text": "Then, Ella the Elephant sprayed a cool splash of water. Leo took a sip and felt better.",
+        "image": "animal_4"
+      },
+      {
+        "text": "Leo breathed in deep and gave a happy ROAR! He thanked his friends with big lion hugs.",
+        "image": "animal_5"
+      }
+    ]
+  },
+  {
+    "id": "sammy-rocket",
+    "title": "Sammy's Big Rocket Ride",
+    "description": "Join Sammy as he flies his cardboard rocket past stars and planets to visit the moon.",
+    "category": "Space & Science",
+    "ageRange": "4-6",
+    "theme": "space",
+    "color": "#EBF5FB",
+    "slides": [
+      {
+        "text": "Sammy built a bright red rocket out of a big cardboard box and shiny silver foil.",
+        "image": "space_1"
+      },
+      {
+        "text": "He put on his bubble helmet, sat inside, and shouted: 'Three, Two, One... Blast off!'",
+        "image": "space_2"
+      },
+      {
+        "text": "The rocket zoomed high past smiling green aliens waving from their little flying saucers.",
+        "image": "space_3"
+      },
+      {
+        "text": "He landed on the soft, cheese-like moon and bounced around in giant floppy hops.",
+        "image": "space_4"
+      },
+      {
+        "text": "Sammy looked back at the blue planet Earth and waved. What a fun space adventure!",
+        "image": "space_5"
+      }
+    ]
+  },
+  {
+    "id": "bella-nap",
+    "title": "Bella the Bright Star's Nap",
+    "description": "Bella is a little star who is too sleepy to shine. She searches for the perfect place to sleep.",
+    "category": "Bedtime Tales",
+    "ageRange": "2-4",
+    "theme": "bedtime",
+    "color": "#F4ECF7",
+    "slides": [
+      {
+        "text": "Bella was a tiny yellow star who lived in the cozy, dark velvet night sky.",
+        "image": "bedtime_1"
+      },
+      {
+        "text": "But tonight, Bella was very sleepy. Her sparkles were dim and she kept yawning.",
+        "image": "bedtime_2"
+      },
+      {
+        "text": "She asked the big round Moon, 'Can I rest on your shoulder?' The Moon smiled and cuddled her.",
+        "image": "bedtime_3"
+      },
+      {
+        "text": "A soft fluffy cloud wrapped around Bella like a warm, cotton blanket.",
+        "image": "bedtime_4"
+      },
+      {
+        "text": "Bella closed her starry eyes and drifted to sleep, dreaming of sweet cosmic sugar drops.",
+        "image": "bedtime_5"
+      }
+    ]
+  },
+  {
+    "id": "toby-tractor",
+    "title": "Toby the Tiny Tractor",
+    "description": "Toby is a small tractor on a big farm, showing that even small helpers can do big things.",
+    "category": "Adventures",
+    "ageRange": "2-4",
+    "theme": "adventure",
+    "color": "#E8F8F5",
+    "slides": [
+      {
+        "text": "Toby was a bright green tractor who lived in a red barn on Clover Farm.",
+        "image": "adventure_1"
+      },
+      {
+        "text": "The big tractors got to carry heavy hay bales, but Toby was only small.",
+        "image": "adventure_2"
+      },
+      {
+        "text": "One afternoon, a little lamb got stuck in a narrow mud puddle by the fence.",
+        "image": "adventure_3"
+      },
+      {
+        "text": "The big tractors were too wide to reach, but tiny Toby squeezed right through!",
+        "image": "adventure_4"
+      },
+      {
+        "text": "Toby gently pulled the lamb out of the mud. Everyone cheered for the smallest hero!",
+        "image": "adventure_5"
+      }
+    ]
+  },
+  {
+    "id": "pippin-scarf",
+    "title": "Pippin's Blue Scarf",
+    "description": "Pippin the penguin gets a beautiful scarf from his grandma, but wind blows it away!",
+    "category": "Animal Friends",
+    "ageRange": "2-4",
+    "theme": "animal",
+    "color": "#EBF5FB",
+    "slides": [
+      {
+        "text": "Pippin was a little penguin who loved sliding on the slippery blue ice sheets.",
+        "image": "animal_1"
+      },
+      {
+        "text": "His grandma knitted him a long, woolly blue scarf to keep him warm.",
+        "image": "animal_2"
+      },
+      {
+        "text": "Suddenly, a gust of icy wind blew. 'Whoosh!' The scarf flew right off his neck!",
+        "image": "animal_3"
+      },
+      {
+        "text": "A friendly seal named Sally caught the scarf on her nose and swam back to him.",
+        "image": "animal_4"
+      },
+      {
+        "text": "Pippin smiled and shared his fish cookies with Sally. They were warm and happy.",
+        "image": "animal_5"
+      }
+    ]
+  },
+  {
+    "id": "cupcake-forest",
+    "title": "The Magical Cupcake Forest",
+    "description": "Penny and Pip explore a sweet forest where cupcakes grow on trees and rivers flow with chocolate.",
+    "category": "Magic & Fantasy",
+    "ageRange": "4-6",
+    "theme": "magic",
+    "color": "#FDEDEC",
+    "slides": [
+      {
+        "text": "Penny and her puppy Pip walked through a secret gate in their backyard garden.",
+        "image": "magic_1"
+      },
+      {
+        "text": "They stepped into a forest where the trees grew sweet cupcakes instead of leaves!",
+        "image": "magic_2"
+      },
+      {
+        "text": "A chocolate river bubbled nearby, and marshmallows floated like little boats.",
+        "image": "magic_3"
+      },
+      {
+        "text": "They met a friendly fairy who gave them strawberry sprinkles that made them float!",
+        "image": "magic_4"
+      },
+      {
+        "text": "After a day of sugary fun, they walked back home, ready for a healthy dinner.",
+        "image": "magic_5"
+      }
+    ]
+  },
+  {
+    "id": "oliver-lights",
+    "title": "Oliver the Owl's Night Lights",
+    "description": "Oliver is afraid of the dark, but he learns that the night is filled with beautiful glow-in-the-dark secrets.",
+    "category": "Bedtime Tales",
+    "ageRange": "2-4",
+    "theme": "bedtime",
+    "color": "#F4ECF7",
+    "slides": [
+      {
+        "text": "Oliver was a fluffy little owl who lived in a tall oak tree.",
+        "image": "bedtime_1"
+      },
+      {
+        "text": "Unlike other owls, Oliver was a bit scared when the sun went down.",
+        "image": "bedtime_2"
+      },
+      {
+        "text": "His mom pointed to the grass. 'Look, Oliver! The night has its own little lanterns.'",
+        "image": "bedtime_3"
+      },
+      {
+        "text": "Dozens of glowing fireflies danced around, lighting up the dark green forest.",
+        "image": "bedtime_4"
+      },
+      {
+        "text": "Oliver smiled, snuggled into his nest, and decided the night was warm and friendly.",
+        "image": "bedtime_5"
+      }
+    ]
+  },
+  {
+    "id": "barnaby-honey",
+    "title": "Barnaby Bear's Honey Hunt",
+    "description": "Barnaby bear searches the forest for a sweet honey treat and finds something even better.",
+    "category": "Animal Friends",
+    "ageRange": "2-4",
+    "theme": "animal",
+    "color": "#FEF9E7",
+    "slides": [
+      {
+        "text": "Barnaby Bear woke up from a long nap with a very rumbly tummy.",
+        "image": "animal_1"
+      },
+      {
+        "text": "'I need some sweet, golden honey!' Barnaby said, sniffing the spring air.",
+        "image": "animal_2"
+      },
+      {
+        "text": "He followed a yellow honeybee to a hollow tree, but it was too high to reach.",
+        "image": "animal_3"
+      },
+      {
+        "text": "His friend Clara the Squirrel climbed up and passed down a honeycomb slice.",
+        "image": "animal_4"
+      },
+      {
+        "text": "Barnaby ate the sweet honey and shared his blueberries with Clara. Sharing is sweet!",
+        "image": "animal_5"
+      }
+    ]
+  },
+  {
+    "id": "chloe-cloud",
+    "title": "Chloe's Colorful Cloud",
+    "description": "Chloe paints a picture of a cloud that comes to life and changes colors with her feelings.",
+    "category": "Magic & Fantasy",
+    "ageRange": "4-6",
+    "theme": "magic",
+    "color": "#E8F8F5",
+    "slides": [
+      {
+        "text": "Chloe loved to paint with bright watercolors on her shiny easel.",
+        "image": "magic_1"
+      },
+      {
+        "text": "She painted a fluffy white cloud, and suddenly it floated off the paper!",
+        "image": "magic_2"
+      },
+      {
+        "text": "When Chloe felt happy, the cloud turned bright sunny yellow and floated high.",
+        "image": "magic_3"
+      },
+      {
+        "text": "When she felt calm, it turned a beautiful sky blue and rained tiny sparkles.",
+        "image": "magic_4"
+      },
+      {
+        "text": "Chloe hugged her magical cloud friend, happy to share all her feelings.",
+        "image": "magic_5"
+      }
+    ]
+  },
+  {
+    "id": "prof-paws",
+    "title": "Professor Paws and the Flying Submarine",
+    "description": "Professor Paws the puppy scientist invents a machine that can swim underwater and fly in the sky.",
+    "category": "Space & Science",
+    "ageRange": "4-6",
+    "theme": "space",
+    "color": "#EBF5FB",
+    "slides": [
+      {
+        "text": "Professor Paws was a smart puppy who wore round glasses and a tiny white coat.",
+        "image": "space_1"
+      },
+      {
+        "text": "He built the 'Bubble-Sub', a blue submarine that had mechanical bird wings!",
+        "image": "space_2"
+      },
+      {
+        "text": "First, they dove deep into the blue ocean, waving at pink starfishes and sea turtles.",
+        "image": "space_3"
+      },
+      {
+        "text": "Then, Paws pressed the red button! 'Whoosh!' The sub soared into the sky like a bird.",
+        "image": "space_4"
+      },
+      {
+        "text": "They flew through a rainbow and landed safely back in the puppy lab. Science is fun!",
+        "image": "space_5"
+      }
+    ]
+  },
+  {
+    "id": "daisy-dance",
+    "title": "Daisy the Duckling Learns to Dance",
+    "description": "Daisy wants to dance like the swans, but she has flat feet. She invents her own cute dance style.",
+    "category": "Animal Friends",
+    "ageRange": "2-4",
+    "theme": "animal",
+    "color": "#FEF9E7",
+    "slides": [
+      {
+        "text": "Daisy was a yellow duckling with big orange feet who lived by the peaceful pond.",
+        "image": "animal_1"
+      },
+      {
+        "text": "She saw beautiful white swans dancing gracefully on the calm water.",
+        "image": "animal_2"
+      },
+      {
+        "text": "Daisy tried to spin, but she tripped over her flat feet and landed with a splash!",
+        "image": "animal_3"
+      },
+      {
+        "text": "Instead of crying, she started to waddle and shake her tail: 'Wiggle, waggle, quack!'",
+        "image": "animal_4"
+      },
+      {
+        "text": "The other ducklings loved it and joined the fun. The waddle-dance was the best!",
+        "image": "animal_5"
+      }
+    ]
+  },
+  {
+    "id": "sparky-firefly",
+    "title": "Sparky the Little Firefly",
+    "description": "Sparky is too shy to light up, but he finds his light when his friends need guidance.",
+    "category": "Bedtime Tales",
+    "ageRange": "2-4",
+    "theme": "bedtime",
+    "color": "#F4ECF7",
+    "slides": [
+      {
+        "text": "Sparky was a tiny firefly who lived in a bush of sweet-smelling jasmine.",
+        "image": "bedtime_1"
+      },
+      {
+        "text": "All his firefly friends loved to flash their bright green lights in the dark.",
+        "image": "bedtime_2"
+      },
+      {
+        "text": "Sparky was too shy, so he hid his glow behind a big green leaf.",
+        "image": "bedtime_3"
+      },
+      {
+        "text": "One night, a little ladybug lost her way home in the thick dark grass.",
+        "image": "bedtime_4"
+      },
+      {
+        "text": "Sparky wanted to help. He took a deep breath, glowed bright yellow, and guided her home!",
+        "image": "bedtime_5"
+      }
+    ]
+  },
+  {
+    "id": "toy-train",
+    "title": "The Missing Toy Train",
+    "description": "Max and Mia follow a trail of cookie crumbs to find their favorite lost wooden train.",
+    "category": "Adventures",
+    "ageRange": "2-4",
+    "theme": "adventure",
+    "color": "#E8F8F5",
+    "slides": [
+      {
+        "text": "Max and Mia had a blue toy train named Chugger who had bright red wheels.",
+        "image": "adventure_1"
+      },
+      {
+        "text": "One afternoon, Chugger went missing from his wooden train track.",
+        "image": "adventure_2"
+      },
+      {
+        "text": "Mia spotted a trail of chocolate cookie crumbs leading under the sofa.",
+        "image": "adventure_3"
+      },
+      {
+        "text": "They peeked underneath and found their puppy, Barnaby, asleep next to Chugger!",
+        "image": "adventure_4"
+      },
+      {
+        "text": "They got their train back and gave Barnaby a soft squeaky ball to play with instead.",
+        "image": "adventure_5"
+      }
+    ]
+  },
+  {
+    "id": "secret-picnic",
+    "title": "Lucy's Secret Garden Picnic",
+    "description": "Lucy invites her stuffed animals to a magical picnic in a secret garden patch.",
+    "category": "Adventures",
+    "ageRange": "4-6",
+    "theme": "adventure",
+    "color": "#FDEDEC",
+    "slides": [
+      {
+        "text": "Lucy put on her straw hat and packed a wicker basket with apple slices.",
+        "image": "adventure_1"
+      },
+      {
+        "text": "She set up a colorful picnic blanket under the big shady willow tree.",
+        "image": "adventure_2"
+      },
+      {
+        "text": "Her guests were Mr. Teddy, Bunny Blue, and a little plastic dinosaur.",
+        "image": "adventure_3"
+      },
+      {
+        "text": "Suddenly, a real red squirrel hopped down and sat next to Bunny Blue!",
+        "image": "adventure_4"
+      },
+      {
+        "text": "Lucy shared her apple slices with the squirrel. It was the best picnic ever!",
+        "image": "adventure_5"
+      }
+    ]
+  },
+  {
+    "id": "benny-bubble",
+    "title": "Benny the Bubble",
+    "description": "Benny is a soap bubble who wants to float to the sky without popping.",
+    "category": "Magic & Fantasy",
+    "ageRange": "2-4",
+    "theme": "magic",
+    "color": "#FEF9E7",
+    "slides": [
+      {
+        "text": "Benny was a round, rainbow-colored soap bubble blown from a plastic wand.",
+        "image": "magic_1"
+      },
+      {
+        "text": "He floated gently over the green lawn, shining in the warm sun.",
+        "image": "magic_2"
+      },
+      {
+        "text": "A sharp rose thorn almost popped him, but a soft breeze pushed him away just in time!",
+        "image": "magic_3"
+      },
+      {
+        "text": "He floated higher and higher, brushing past a fluffy pink cloud.",
+        "image": "magic_4"
+      },
+      {
+        "text": "Benny landed softly on a wet leaf, happy to stay whole and rest in the garden.",
+        "image": "magic_5"
+      }
+    ]
+  },
+  {
+    "id": "rusty-robot",
+    "title": "Rusty the Robot's New Oil",
+    "description": "Rusty the robot squeaks when he walks, until he invents a special rainbow oil that makes him dance.",
+    "category": "Space & Science",
+    "ageRange": "4-6",
+    "theme": "space",
+    "color": "#EBF5FB",
+    "slides": [
+      {
+        "text": "Rusty was a shiny silver robot who made a loud 'Squeak, squeak!' when he moved.",
+        "image": "space_1"
+      },
+      {
+        "text": "He tried to run in the park, but his squeaky knees made the birds fly away.",
+        "image": "space_2"
+      },
+      {
+        "text": "Rusty went to his workshop and mixed sunflower seeds with bright flower petals.",
+        "image": "space_3"
+      },
+      {
+        "text": "He created a colorful 'Rainbow Oil' and dropped it on his squeaky joints.",
+        "image": "space_4"
+      },
+      {
+        "text": "Rusty did a smooth robot dance with no squeaks at all! 'Beep boop, hooray!'",
+        "image": "space_5"
+      }
+    ]
+  },
+  {
+    "id": "slow-sloth",
+    "title": "The Sloth Who Wanted to Run",
+    "description": "Samy the sloth wants to join the forest race, and discovers his slow speed is perfect for dodging obstacles.",
+    "category": "Animal Friends",
+    "ageRange": "4-6",
+    "theme": "animal",
+    "color": "#E8F8F5",
+    "slides": [
+      {
+        "text": "Samy was a sleepy brown sloth who lived high in the green jungle canopy.",
+        "image": "animal_1"
+      },
+      {
+        "text": "He saw the fast cheetahs and leopards preparing for the big jungle race.",
+        "image": "animal_2"
+      },
+      {
+        "text": "Samy decided to enter! He crawled down very slowly: 'Step... step... pause.'",
+        "image": "animal_3"
+      },
+      {
+        "text": "During the race, the cheetahs ran so fast they missed the signs and got lost.",
+        "image": "animal_4"
+      },
+      {
+        "text": "Samy followed the signs slowly, crossed the finish line, and won a golden banana!",
+        "image": "animal_5"
+      }
+    ]
+  },
+  {
+    "id": "goodnight-puppy",
+    "title": "Goodnight, Little Puppy",
+    "description": "A little puppy completes his bedtime routine and snuggles in his warm doggy bed.",
+    "category": "Bedtime Tales",
+    "ageRange": "2-4",
+    "theme": "bedtime",
+    "color": "#F4ECF7",
+    "slides": [
+      {
+        "text": "Patch was a little puppy with one brown spot over his left eye.",
+        "image": "bedtime_1"
+      },
+      {
+        "text": "First, he ate his tasty crunchy dinner and drank cold water from his blue bowl.",
+        "image": "bedtime_2"
+      },
+      {
+        "text": "Then, his owner brushed his soft fur and gave him his squeaky chew toy.",
+        "image": "bedtime_3"
+      },
+      {
+        "text": "Patch curled up on his fluffy red bed and sighed a happy puppy sigh.",
+        "image": "bedtime_4"
+      },
+      {
+        "text": "He closed his eyes as the stars began to sparkle outside. Goodnight, Patch!",
+        "image": "bedtime_5"
+      }
+    ]
+  },
+  {
+    "id": "diggy-dino",
+    "title": "Diggy the Dino's Sandcastle",
+    "description": "Diggy the little dinosaur uses his big tail to build the biggest sandcastle on the beach.",
+    "category": "Adventures",
+    "ageRange": "4-6",
+    "theme": "adventure",
+    "color": "#FEF9E7",
+    "slides": [
+      {
+        "text": "Diggy was a friendly green dinosaur with a long, strong tail.",
+        "image": "adventure_1"
+      },
+      {
+        "text": "He went to the sunny beach with his yellow bucket and plastic shovel.",
+        "image": "adventure_2"
+      },
+      {
+        "text": "Shoveling sand with his hands took too long, so he used his big tail like a bulldozer!",
+        "image": "adventure_3"
+      },
+      {
+        "text": "With one big sweep of his tail, he piled up a giant hill of sand.",
+        "image": "adventure_4"
+      },
+      {
+        "text": "He decorated the castle with seashells and a red seaweed flag. Roar-some job, Diggy!",
+        "image": "adventure_5"
+      }
+    ]
+  }
+]
